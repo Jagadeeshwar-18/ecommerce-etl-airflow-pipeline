@@ -1,0 +1,7 @@
+﻿order_id,customer_id,order_date,product_category,quantity,unit_price,status
+1001,C001,2026-10-01,Electronics,1,499.99,completed
+1002,C002,2026-10-02,Apparel,2,29.50,completed
+1002,C002,2026-10-02,Apparel,2,29.50,completed
+1003,C003,2026-10-03,Home,1,0.00,cancelled
+1004,C001,2026-10-04,Electronics,2,199.00,completed
+1005,C004,2026-10-05,Books,3,15.00,completed
